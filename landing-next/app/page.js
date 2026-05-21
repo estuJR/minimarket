@@ -31,7 +31,7 @@ export default function Home() {
 
           <a
             style={styles.mainButton}
-            href="https://javieralvizures2006.github.io/minimarket/"
+            href="https://estuJR.github.io/minimarket/"
             target="_blank"
           >
             Ir a la tienda principal
